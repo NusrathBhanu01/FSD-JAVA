@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Show and Hide</title>
+</head>
+<body>
+<h2>Welcome to HTML and Javascript</h2> 
+<p id="message">JAVASCRIPT USING SHOW AND HIDE</p>
+<button onclick="showText()">Show</button>
+<button onclick="hideText()">Hide</button>
+<script>
+    function showText() {
+        document.getElementById("message").style.display = "block";
+    }
+    function hideText() {
+        document.getElementById("message").style.display = "none";
+    }
+</script>
+</body>
+</html>
